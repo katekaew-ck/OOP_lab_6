@@ -1,1 +1,1 @@
-print("Okkkk")
+print("Ok")
